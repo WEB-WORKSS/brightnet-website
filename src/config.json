@@ -11,7 +11,9 @@
   "address": "",
   "firstMarket": "Lagos and Abuja, Nigeria",
 
-  "founders": [],
+  "founders": [
+    { "name": "Fehin Babalola", "title": "Founder", "linkedin": "", "photo": "", "bio": "" }
+  ],
   "_foundersExample": [
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "" }
   ],

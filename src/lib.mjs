@@ -96,7 +96,7 @@ export function footer(c) {
       <div class="footer-brand">
         <a class="brand" href="/" aria-label="${esc(c.name)} home">${logoMark()}<span class="wordmark">${esc(c.name)}</span></a>
         <p>A parent-led AI tutor for children aged 3 to 7. The parent picks the lesson, the tutor teaches it, the parent gets the recap. First families: ${esc(c.firstMarket)}.</p>
-        ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${c.founders.map((f) => `<a href="/about/#team">${esc(f.name)}</a>, ${esc(f.title)}`).join('; ')}.</p>` : ''}
+        ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${c.founders.map((f) => `<a href="/about/#team">${esc(f.name)}</a>${f.title && f.title !== 'Founder' ? `, ${esc(f.title)}` : ''}`).join('; ')}.</p>` : ''}
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
         ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
