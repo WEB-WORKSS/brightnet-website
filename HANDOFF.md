@@ -8,7 +8,7 @@ Built from *Brightnest: Business Concept and Strategy* (6 Dec 2026), with the co
 |---|---|---|
 | **Domain** | `brightnet.site` | Not in the concept doc. This is a working value only and must be a domain you own, matching your AWS application email. |
 | **Business email** | `hello@brightnet.site` | A working value. It must be a real mailbox on that domain. It appears on every page and in the structured data. |
-| **Founder** | Fehin Babalola, Founder | Shown on the home page (Team section and company facts), `/about/#team`, the footer of every page and the structured data. Still missing: a **LinkedIn URL** and a **photo** (put it in `src/assets/img/team/`); until then the card shows initials. If Fehin's title should be "Founder & CEO", change `title` in `config.json`. |
+| **Founder** | Fehin Babalola, Founder & CEO | Shown on the home page (Team section and company facts), `/about/#team`, the footer of every page and the structured data. Still missing: a **LinkedIn URL** and a **photo** (put it in `src/assets/img/team/`); until then the card shows initials. |
 | **Legal entity and country** | none | Shown when provided. Without a country, the Terms have no governing-law clause. |
 
 ## 2. Decisions and checks
