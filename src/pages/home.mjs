@@ -1,4 +1,4 @@
-import { icon, badge, phase, ctaBand, yes, no, part, morningCard, childCard, recapCard, founderCards } from '../lib.mjs';
+import { esc, icon, badge, phase, ctaBand, yes, no, part, morningCard, childCard, recapCard, founderCards } from '../lib.mjs';
 import { STATS, SOURCE_NOTE } from './shared.mjs';
 
 export default (c) => ({
@@ -204,7 +204,8 @@ export default (c) => ({
       <div><dt>Stage</dt><dd>Building initial product</dd></div>
       <div><dt>Ages</dt><dd>3 to 7</dd></div>
       ${c.founders.length ? `<div><dt>${c.founders[0].title}</dt><dd>${c.founders[0].name}</dd></div>` : ''}
-      <div><dt>Contact</dt><dd><a href="mailto:${c.email}">${c.email}</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></dd></div>
+      ${c.companyLinkedin ? `<div><dt>Company page</dt><dd><a href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} on LinkedIn</a></dd></div>` : ''}
     </dl>
   </div>
 </section>

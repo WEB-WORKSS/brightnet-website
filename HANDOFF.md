@@ -7,8 +7,9 @@ Built from *Brightnest: Business Concept and Strategy* (6 Dec 2026), with the co
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Domain** | `brightnet.site` | Not in the concept doc. This is a working value only and must be a domain you own, matching your AWS application email. |
-| **Business email** | `hello@brightnet.site` | A working value. It must be a real mailbox on that domain. It appears on every page and in the structured data. |
+| **Business email** | `fehin@brightnet.top` | Must be a real mailbox. It appears on every page and in the structured data. |
 | **Founder** | Fehin Babalola, Founder & CEO | Shown on the home page (Team section and company facts), `/about/#team`, the footer of every page and the structured data. Still missing: a **LinkedIn URL** and a **photo** (put it in `src/assets/img/team/`); until then the card shows initials. |
+| **Company LinkedIn page** | `https://www.linkedin.com/company/brigh-tnet/` | Shown as the company page near the founder on Home and About, in Company facts, Contact sidebar, footer, and structured data. |
 | **Legal entity and country** | none | Shown when provided. Without a country, the Terms have no governing-law clause. |
 
 ## 2. Decisions and checks
@@ -32,4 +33,4 @@ Built from *Brightnest: Business Concept and Strategy* (6 Dec 2026), with the co
 
 ## 4. Cross-page consistency
 
-Every page and the metadata read from `config.json`: Brightnet · www.brightnet.site · hello@brightnet.site · founded 2026 · building initial product · first families in Lagos and Abuja · ages 3 to 7 · AWS proposed only · pricing proposed. The build fails on broken internal links, missing anchors, more than one `<h1>`, or placeholder text.
+Every page and the metadata read from `config.json`: Brightnet · www.brightnet.site · fehin@brightnet.top · founded 2026 · building initial product · first families in Lagos and Abuja · ages 3 to 7 · AWS proposed only · pricing proposed. The build fails on broken internal links, missing anchors, more than one `<h1>`, or placeholder text.

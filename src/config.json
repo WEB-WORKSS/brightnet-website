@@ -3,7 +3,7 @@
 
   "name": "Brightnet",
   "domain": "brightnet.site",
-  "email": "hello@brightnet.site",
+  "email": "fehin@brightnet.top",
   "foundedYear": 2026,
 
   "legalName": "",
@@ -18,7 +18,7 @@
     { "name": "Full Name", "title": "Founder & CEO", "linkedin": "https://www.linkedin.com/in/handle", "photo": "/assets/img/team/full-name.jpg", "bio": "" }
   ],
 
-  "companyLinkedin": "",
+  "companyLinkedin": "https://www.linkedin.com/company/brigh-tnet/",
 
   "formEndpoint": "",
   "_formEndpointNote": "Optional HTTPS endpoint that accepts the contact form as JSON (see infra/contact-form). Leave empty and the form opens a pre-filled email to the address above."

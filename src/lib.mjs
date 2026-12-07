@@ -67,7 +67,7 @@ export function founderCards(c) {
       <span class="role">${esc(f.title)}, ${esc(c.name)}</span>
       ${f.bio ? `<p>${esc(f.bio)}</p>` : ''}
       ${f.linkedin ? `<a class="arrow-link" href="${esc(f.linkedin)}" rel="noopener" target="_blank">LinkedIn profile</a>` : ''}
-    </article>`).join('')}</div>`;
+    </article>`).join('')}</div>${c.companyLinkedin ? `<p class="mt-1 mb-0"><a class="arrow-link" href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} company page on LinkedIn</a></p>` : ''}`;
 }
 
 export function header(c, p) {
@@ -99,7 +99,7 @@ export function footer(c) {
         ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${c.founders.map((f) => `<a href="/about/#team">${esc(f.name)}</a>${f.title && f.title !== 'Founder' ? `, ${esc(f.title)}` : ''}`).join('; ')}.</p>` : ''}
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
-        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
+        ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener" target="_blank">${esc(c.name)} company page on LinkedIn</a></p>` : ''}
       </div>
       <div><h2>Product</h2><ul>
         <li><a href="/product/#topic-planner">Topic Planner</a></li><li><a href="/product/#lesson-builder">Lesson Builder</a></li><li><a href="/product/#child-mode">Child Mode</a></li><li><a href="/product/#evening-recap">Evening Recap</a></li><li><a href="/demo/">Live demo</a></li></ul></div>
